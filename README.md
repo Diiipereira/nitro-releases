@@ -1,8 +1,8 @@
 # Nitro
 
-Otimizador do Windows 11 para jogos. Antes de mudar qualquer coisa, o Nitro mostra o que muda no Windows. Cada mudança fica no histórico e pode ser desfeita.
+Otimizador do Windows 11 para jogos. Antes de aplicar um ajuste, o Nitro mostra o que muda e como revertê-lo. Os ajustes reversíveis ficam no histórico.
 
-**[Baixar a versão mais recente](https://github.com/Diiipereira/nitro-releases/releases/latest)** · Windows 11 64 bits
+**[Baixar a versão mais recente](https://github.com/Diiipereira/nitro-releases/releases/latest)** · Windows 11 x64
 
 > [!NOTE]
 > O Nitro está em beta. A tela Teste A/B ainda está em desenvolvimento, e os números dela podem ser imprecisos.
@@ -79,7 +79,11 @@ Tudo o que o Nitro mudou, com o que continua valendo agora e o botão para desfa
 
 ![Tela Histórico, com as mudanças e os pontos de restauração](imagens/historico.png)
 
-## Tudo pode ser desfeito
+### Limpeza
+
+A tela Limpeza mostra as categorias e permite escolher o que limpar. Arquivos apagados por essa operação não podem ser recuperados pelo Nitro.
+
+## Reversão de ajustes
 
 - Cada ajuste mostra o que muda e como voltar antes de você aplicar.
 - **Reverter tudo**, em Otimizações, volta os ajustes, os programas tirados da inicialização, a placa de vídeo escolhida por jogo e os apps removidos.
@@ -89,7 +93,7 @@ Tudo o que o Nitro mudou, com o que continua valendo agora e o botão para desfa
 
 ## Requisitos
 
-- Windows 11, 64 bits.
+- Windows 11 x64 (Intel ou AMD).
 - Permissão de administrador. Muitos ajustes valem para o Windows inteiro, então o Nitro pede essa permissão ao abrir. Quando ele abre junto com o Windows, não pergunta de novo a cada vez.
 
 ## Como instalar
@@ -109,7 +113,7 @@ Cada atualização é conferida por uma assinatura digital antes de instalar. Um
 
 ## Privacidade
 
-O Nitro não envia nenhum dado. Ele só usa a internet para procurar atualizações, e isso só baixa um arquivo deste repositório, sem mandar nada sobre o seu PC. Os dados do Nitro ficam no seu PC, em `%APPDATA%\Nitro`.
+Os dados do Nitro ficam no seu PC, em `%APPDATA%\Nitro`. O aplicativo consulta este repositório para verificar e baixar atualizações. Quando você inicia um teste da conexão, o Nitro envia pings ao roteador e a destinos da Cloudflare e do Google.
 
 ## Desinstalar
 
