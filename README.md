@@ -7,7 +7,7 @@ Otimizador do Windows 11 para jogos. Antes de aplicar um ajuste, o Nitro mostra 
 > [!NOTE]
 > O Nitro está em beta. A tela Teste A/B ainda está em desenvolvimento, e os números dela podem ser imprecisos.
 
-![Tela Início do Nitro, com o diagnóstico do PC, o perfil recomendado e o Modo Jogo](imagens/inicio.png)
+![Tela Início do Nitro, com o que precisa de atenção no PC, o último jogo, o Modo Jogo e o perfil recomendado](imagens/inicio.png)
 
 ## O que o Nitro faz
 
@@ -58,7 +58,7 @@ Cada diferença vem com a margem de erro, para separar um ganho de verdade de um
 
 Mostra o FPS, o 1% low, o gráfico do tempo de cada quadro e o uso do processador e da placa de vídeo por cima do jogo. Os presets prontos podem ser ajustados à mão. O overlay é uma janela à parte, por cima do jogo: o Nitro não injeta nada no jogo.
 
-![Tela Overlay, com os presets e a prévia do overlay](imagens/overlay.png)
+![Tela Overlay, com a prévia do overlay, os modelos prontos e os ajustes de aparência](imagens/overlay.png)
 
 ### Correções
 
@@ -77,7 +77,7 @@ Os consertos da própria Microsoft para problemas comuns do Windows, um clique c
 
 Tudo o que o Nitro mudou, com o que continua valendo agora e o botão para desfazer cada item. A mesma tela mostra os pontos de restauração do Windows e cria um novo quando você quiser.
 
-![Tela Histórico, com as mudanças e os pontos de restauração](imagens/historico.png)
+![Tela Histórico, com as mudanças que o Nitro fez e a aba dos pontos de restauração](imagens/historico.png)
 
 ### Limpeza
 
@@ -107,7 +107,7 @@ A tela Limpeza mostra as categorias e permite escolher o que limpar. Arquivos ap
 O Nitro procura uma versão nova ao abrir e a cada 6 horas.
 
 - **Com a janela fechada** (Nitro na bandeja): ele instala sozinho, mas nunca durante uma sessão do Modo Jogo ou um Teste A/B.
-- **Com a janela aberta:** a versão nova aparece em Configurações › Atualizações, com as notas da versão e o botão **Instalar agora**.
+- **Com a janela aberta:** a versão nova aparece em Configurações › Atualizações, com as notas da versão e o botão **Instalar**.
 
 Cada atualização é conferida por uma assinatura digital antes de instalar. Um arquivo alterado é recusado.
 
