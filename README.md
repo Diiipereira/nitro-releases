@@ -37,7 +37,7 @@ Ajustes do Windows separados por assunto: IA e Copilot, privacidade, apps e inte
 
 ### Modo Jogo
 
-O Nitro encontra os jogos da Steam, da Epic e da GOG, e você pode adicionar outros pelo executável. Cada jogo tem um perfil próprio: prioridade do processador, placa de vídeo preferida, programas para fechar e ajustes que valem só enquanto o jogo está aberto. Quando o jogo abre, o Nitro aplica o perfil. Quando o jogo fecha, desfaz tudo.
+O Nitro encontra os jogos da Steam, da Epic, da GOG e da Riot, e os novos entram sozinhos na lista. Os outros você adiciona pelo executável. Cada jogo tem um perfil próprio: prioridade do processador, placa de vídeo preferida, programas para fechar e ajustes que valem só enquanto o jogo está aberto. Quando o jogo abre, o Nitro aplica o perfil. Quando o jogo fecha, desfaz tudo.
 
 O Modo Jogo nunca mexe em anti-cheats (EasyAntiCheat, BattlEye, Vanguard e outros), no launcher do jogo, em drivers, no shell do Windows nem no próprio Nitro.
 
@@ -69,7 +69,8 @@ Os consertos da própria Microsoft para problemas comuns do Windows, um clique c
 - limpar o cache de DNS;
 - resetar a rede;
 - acertar o relógio;
-- religar o áudio, entre outros.
+- religar o áudio;
+- limpar o cache da Microsoft Store, entre outros.
 
 ![Tela Correções](imagens/correcoes.png)
 
@@ -86,7 +87,7 @@ A tela Limpeza mostra as categorias e permite escolher o que limpar. Arquivos ap
 ## Reversão de ajustes
 
 - Cada ajuste mostra o que muda e como voltar antes de você aplicar.
-- **Reverter tudo**, em Otimizações, volta os ajustes, os programas tirados da inicialização, a placa de vídeo escolhida por jogo e os apps removidos.
+- **Reverter tudo**, em Otimizações, volta os ajustes, os programas tirados da inicialização, a placa de vídeo escolhida para cada jogo ou programa, o DNS e os apps removidos.
 - Antes de aplicar um perfil ou remover apps, o Nitro pode criar um ponto de restauração do Windows. Em Configurações, você escolhe se ele cria sozinho ou só quando você marcar.
 - Ao desinstalar, o Nitro pergunta se você quer voltar tudo o que ele mudou.
 - O Nitro nunca desativa o Windows Defender, o Firewall, o UAC nem o SmartScreen, e nunca desliga o Windows Update de vez.
@@ -113,7 +114,7 @@ Cada atualização é conferida por uma assinatura digital antes de instalar. Um
 
 ## Privacidade
 
-Os dados do Nitro ficam no seu PC, em `%APPDATA%\Nitro`. O aplicativo consulta este repositório para verificar e baixar atualizações. Quando você inicia um teste da conexão, o Nitro envia pings ao roteador e a destinos da Cloudflare e do Google.
+Os dados do Nitro ficam no seu PC, em `%APPDATA%\Nitro`. O aplicativo consulta este repositório para verificar e baixar atualizações. Quando você inicia um teste da conexão, o Nitro envia pings ao roteador e a destinos da Cloudflare e do Google. Quando você compara o DNS, ele pergunta o endereço de 12 sites conhecidos ao DNS em uso, à Cloudflare, ao Google e ao Quad9.
 
 ## Desinstalar
 
